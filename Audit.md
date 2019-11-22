@@ -68,7 +68,9 @@ It’s also using an unsupported version of jQuery.
 
 ## 3. SEO
 
-PWA: Non of the two sites qualify as a progressive web app at the moment.
+## 4. PWA
+
+Non of the two sites qualify as a progressive web app at the moment.
 
 
 
