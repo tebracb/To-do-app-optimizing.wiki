@@ -7,12 +7,15 @@ The application is designed with the Model–View–Controller (MVC) software de
 The components of a MVC application: 
 
 _Model_
+
 The central component of the pattern, responsible for the data logic. It’s independent of the user interface.  It receives user input from the controller.
 
 _View_
+
 A (visual) representation of its model in a particular format.
 
 _Controller_
+
 A controller is the link between the user and the system, as well as the Model and the View. The controller receives input and converts it to commands for the Model or View.
  
 **2.File structure**
