@@ -4,7 +4,7 @@ The application is designed with the Model–View–Controller (MVC) software de
 
 ![visual representation of the MVC pattern, source:wikipedia](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/MVC-Process.svg/300px-MVC-Process.svg.png)
 
-The components of a MVC application: 
+The components of an MVC application: 
 
 _Model_
 
