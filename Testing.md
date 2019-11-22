@@ -24,5 +24,5 @@ I also noticed that the toggle all functionality (clicking the Ë… symbol) doesnâ
 **2. Jasmine**
 
 The second part of testing was executed by Jasmine, the open source testing framework for JavaScript. 
-Here I complemented the already existing tests with new ones based on pre-defined specifications. All the testing in place is unit testing, the testing should include integration tests in the future, especially if the functionality of the app will be extended.
+Here I complemented the already existing tests with new ones based on pre-defined specifications. All the testing in place is unit testing. The testing should include integration tests in the future, especially if the functionality of the app will be extended.
 
