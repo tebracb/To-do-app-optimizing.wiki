@@ -1,7 +1,8 @@
 ## 1.Manual testing
 
- During the manual testing of the application I located the bugs and weak points of the application.
-**1.1 I corrected the typo in controller.js.**
+ During the manual testing of the application I located the bugs and weak points of the application. The following changes were made: 
+
+**1.1 I corrected the typo in controller.js:**
 
 `Controller.prototype.adddItem = function (title) {
 ...
@@ -12,7 +13,7 @@ To this:
 ...
 }`
 
-**1.2 I fixed the issue with the possible duplicate ID’s by changing the way the ID is generated.**
+**1.2 I fixed the issue with the possible duplicate ID’s by changing the way the ID is generated:**
 
 I replaced the following code:
 
@@ -30,7 +31,7 @@ with this:
 
 The new ID is a timestamp, therefore can never get repeated.
 
-**1.3 Toggle All**
+**1.3 Toggle All:**
 
  I also noticed that the toggle all functionality (clicking the ˅ symbol) doesn’t work. I fixed the problem by adding the missing id to the checkbox and label in index.html.
 
