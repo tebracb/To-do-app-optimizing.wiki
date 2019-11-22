@@ -34,5 +34,11 @@ Separate files for the separate components of the MVC model:
 *  model.js
 *  and view.js
 
+Other js files:
+* app.js
+* helpers.js
+* store.js
+* template.js
+
 
 ***
