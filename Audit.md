@@ -25,7 +25,7 @@ I compared the two sites with the lighthouse tool in the chrome developer tools.
 
 ## 1. Performance 
 
-Comparing the performance metrics shows that our site is getting good (green) scores in all 6 of the metrics, while the competitor’s site gets green in 5 of the categories, and one average (yellow) score in Max Potential First Input Delay. Our site however is faster in all the categories (having the loading times under 1sec). The main reason of this is the difference in complexity between the two apps and the displayed advertisements on the competitor’s site. 
+Comparing the performance metrics shows that our site is getting good (green) scores in all 6 of the metrics, while the competitor’s site gets green in 5 of the categories, and one average (yellow) score in Max Potential First Input Delay. Todo-app is faster in all the categories (having the loading times under 1sec). The main reason of this is the difference in complexity between the two apps and the displayed advertisements on the competitor’s site. 
 The competitor’s site is also more dependent on 3rd party libraries, which negatively affects the performance:
 
 ![](https://i.imgur.com/6lnajBE.png?1)
@@ -38,7 +38,7 @@ Loading summary of our todo-app:
 
 ![](https://i.imgur.com/Bi0eqan.png?1)
 
-In the detailed summary it’s visible that all actions take significantly longer on the competitor’s site. Scripting takes significantly longer because of the Timer Fired and Animation Frame Fired Function calls, which take a lot of time 
+In the detailed summary it’s visible that all actions take significantly longer on todolistme.net. Scripting takes significantly longer because of the Timer Fired and Animation Frame Fired Function calls, which take a lot of time 
 
 ## 2. Accessibility
 
@@ -65,7 +65,7 @@ Internationalization and localization:
 
 ## 3. Best Practices
 
-An other big weakness of the competitor’s site that it doesn’t use https, therefore is not secure. Moreover, it’s using the outdated HTTP 1.1 protocol instead of HTTP2.
+An other big weakness of todolistme.net site that it doesn’t use https, therefore is not secure. Moreover, it’s using the outdated HTTP 1.1 protocol instead of HTTP2.
 It’s also using an unsupported version of jQuery.
 
 ## 4. SEO
