@@ -21,13 +21,18 @@ A controller is the link between the user and the system, as well as the Model a
 **2.File structure**
 
 HTML: 
-Index.html – the text file giving the basic structure of the page
+* Index.html – the text file giving the basic structure of the page
+
 CSS:
 * index.css in the todomvc-app-css folder 
 *  base.css in the todomvc-common folder 
 Both of the files are loaded within the node moduls.
+
 JS:
-Separate files for the separate components of the MVC model, controller.js, model.js and view.js
+Separate files for the separate components of the MVC model:
+*  controller.js
+*  model.js
+*  and view.js
 
 
 ***
