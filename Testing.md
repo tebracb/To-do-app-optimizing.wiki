@@ -4,12 +4,14 @@
 I corrected the typo in controller.js. I fixed the issue with the possible duplicate ID’s by changing the way the ID is generated.
 
 I replaced the following code:
-`    var newId = ""; 
-	    var charset = "0123456789";
 
-        for (var i = 0; i < 6; i++) {
+`var newId = ""; 
+	    var charset = "0123456789";`
+
+`for (var i = 0; i < 6; i++) {
      		newId += charset.charAt(Math.floor(Math.random() * charset.length));
 		}`
+       
 
 with this:
 
