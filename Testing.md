@@ -44,5 +44,33 @@ got changed to:
 ## 2. Jasmine
 
 The second part of testing was executed by Jasmine, the open source testing framework for JavaScript. 
-Here I complemented the already existing tests with new ones based on pre-defined specifications. All the testing in place is unit testing. The testing should include integration tests in the future, especially if the functionality of the app will be extended.
+Here I complemented the already existing tests with new ones based on pre-defined specifications. 
+
+One test needed to be extended. In the original spy setup an important functionality was not mimiced, therefore an otherwise correct test could not pass.
+
+The following changes were made:
+
+
+`model.update.and.callFake(function (id, updateData, callback) {
+			callback();
+		});`
+
+was changed to:
+
+    model.update.and.callFake(function(id, updateData, callback) {
+      if (id) {
+        for (var i = 0; i < todos.length; i++) {
+          if (todos[i].id === id) {
+            for (var key in updateData) {
+              todos[i][key] = updateData[key];
+            }
+            break;
+          }
+        }
+      }
+      callback();
+    });
+
+
+All the testing in place is unit testing. The testing should include integration tests in the future, especially if the functionality of the app will be extended.
 
