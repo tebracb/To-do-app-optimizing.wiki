@@ -1,7 +1,9 @@
-**1.Model–view–controller pattern **
+**1.Model–view–controller pattern**
  
-![visual representation of the MVC pattern, source:wikipedia](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/MVC-Process.svg/300px-MVC-Process.svg.png)
 The application is designed with the Model–View–Controller (MVC) software design pattern. The program logic is separated into three interconnected elements. The main advantage of the pattern is easy code-reuse and parallel development.
+
+![visual representation of the MVC pattern, source:wikipedia](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/MVC-Process.svg/300px-MVC-Process.svg.png)
+
 The components of a MVC application: 
 
 _Model_
