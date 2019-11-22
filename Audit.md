@@ -63,12 +63,14 @@ Internationalization and localization:
 
 •	<html> element does not have a [lang] attribute
 
+## 3. Best Practices
+
 An other big weakness of the competitor’s site that it doesn’t use https, therefore is not secure. Moreover, it’s using the outdated HTTP 1.1 protocol instead of HTTP2.
 It’s also using an unsupported version of jQuery.
 
-## 3. SEO
+## 4. SEO
 
-## 4. PWA
+## 5. PWA
 
 Non of the two sites qualify as a progressive web app at the moment.
 
