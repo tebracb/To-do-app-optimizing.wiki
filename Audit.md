@@ -38,7 +38,8 @@ Loading summary of our todo-app:
 
 ![](https://i.imgur.com/Bi0eqan.png?1)
 
-In the detailed summary it’s visible that all actions take significantly longer on todolistme.net. Scripting takes significantly longer because of the Timer Fired and Animation Frame Fired Function calls, which take a lot of time 
+In the detailed summary it’s visible that all actions take significantly longer on todolistme.net. Scripting takes significantly longer because of the Timer Fired and Animation Frame Fired Function calls, which take a lot of time.
+Optimizing the javascript code and to have an effective catche policy are recommendations that can help avoiding similar problems.
 
 ## 2. Accessibility
 
