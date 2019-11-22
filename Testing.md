@@ -1,7 +1,7 @@
-**1.Manual testing**
+## 1.Manual testing
 
  During the manual testing of the application I located the bugs and weak points of the application.
-1.1 I corrected the typo in controller.js.
+**1.1 I corrected the typo in controller.js.**
 
 `Controller.prototype.adddItem = function (title) {
 ...
@@ -12,7 +12,7 @@ To this:
 ...
 }`
 
-1.2 I fixed the issue with the possible duplicate ID’s by changing the way the ID is generated.
+**1.2 I fixed the issue with the possible duplicate ID’s by changing the way the ID is generated.**
 
 I replaced the following code:
 
@@ -30,7 +30,9 @@ with this:
 
 The new ID is a timestamp, therefore can never get repeated.
 
-1.3 I also noticed that the toggle all functionality (clicking the ˅ symbol) doesn’t work. I fixed the problem by adding the missing id to the checkbox and label in index.html.
+**1.3 Toggle All**
+
+ I also noticed that the toggle all functionality (clicking the ˅ symbol) doesn’t work. I fixed the problem by adding the missing id to the checkbox and label in index.html.
 
 `<input class="toggle-all" type="checkbox">`
 
@@ -38,7 +40,7 @@ got changed to:
 
 `<input id="toggle-all" class="toggle-all" type="checkbox">`
 
-**2. Jasmine**
+## 2. Jasmine
 
 The second part of testing was executed by Jasmine, the open source testing framework for JavaScript. 
 Here I complemented the already existing tests with new ones based on pre-defined specifications. All the testing in place is unit testing. The testing should include integration tests in the future, especially if the functionality of the app will be extended.
