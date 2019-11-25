@@ -48,21 +48,21 @@ todolistme.net is scoring low in the accessibility scale because of the followin
 
 Contrast:
 
-•	Background and foreground colors do not have a sufficient contrast ratio.
+* 	Background and foreground colors do not have a sufficient contrast ratio.
 
 Best practices:
  
-•	[id] attributes on the page are not unique
+* 	[id] attributes on the page are not unique
 
 Names and labels:
 
-•	<frame> or <iframe> elements do not have a title
-•	Image elements do not have [alt] attributes
-•	Form elements do not have associated labels
+* 	<frame> or <iframe> elements do not have a title
+* 	Image elements do not have [alt] attributes
+* 	Form elements do not have associated labels
 
 Internationalization and localization:
 
-•	<html> element does not have a [lang] attribute
+* 	<html> element does not have a [lang] attribute
 
 ## 3. Best Practices
 
@@ -70,24 +70,24 @@ An other big weakness of todolistme.net site that it doesn’t use https, theref
 It’s also using an unsupported version of jQuery.
 
 Other weaknesses:
-• Uses document.write() 
-• Includes front-end JavaScript libraries with known security vulnerabilities 
+*  Uses document.write() 
+*  Includes front-end JavaScript libraries with known security vulnerabilities 
 
 ## 4. SEO
 
 ### todolistme
 Mobile Friendly:
-• Does not have a <meta name="viewport"> tag with width or initial-scale No viewport meta tag found 
+*  Does not have a <meta name="viewport"> tag with width or initial-scale No viewport meta tag found 
 
 Content Best Practices:
-• Image elements do not have [alt] attributes 
+*  Image elements do not have [alt] attributes 
 
 ### todo-app
 Mobile Friendly:
-• Does not have a <meta name="viewport"> tag with width or initial-scale No viewport meta tag found 
+*  Does not have a <meta name="viewport"> tag with width or initial-scale No viewport meta tag found 
 
 Content Best Practices:
-• Document does not have a meta description 
+*  Document does not have a meta description 
 
 ## 5. PWA
 
