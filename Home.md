@@ -10,6 +10,7 @@ The main objectives were:
 
 This todo app is an easy to use app to track todo's. It has a simple user interface that enables adding, deleting, editing todos, as well as marking them complete or incomplete.
 
+
 The design of the application follows the MVC (Model, View, Controller) approach in JavaScript. 
 In the [Technical description](https://github.com/tebracb/To-do-app-optimizing/wiki/Technical-description) you can find more information on the technical details of the project.
 
