@@ -9,6 +9,7 @@
 }`
 
 To this:
+
 `Controller.prototype.addItem = function (title) {
 ...
 }`
@@ -46,7 +47,7 @@ got changed to:
 The second part of testing was executed by Jasmine, the open source testing framework for JavaScript. 
 Here I complemented the already existing tests with new ones based on pre-defined specifications. 
 
-One test needed to be extended. In the original spy setup an important functionality was not mimiced, therefore an otherwise correct test could not pass.
+One test needed to be extended. In the original spy setup in ControllerSpec.js an important functionality was not mimiced, therefore an otherwise correct test could not pass.
 
 The following changes were made:
 
