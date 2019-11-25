@@ -3,6 +3,7 @@ The main objectives were:
 * Take over an existing JavaScript project
 * Optimize the performance of a project using DevTools
 * Implement unit and functional tests in a web application
+* Write technical documentation
 
 
 ### Description: 
@@ -17,4 +18,4 @@ Download the file and open it in your preferred text editor. Run the following c
 
 `npm install`
 
-Usage: The next section is usage, in which you instruct other people on how to use your project after they’ve installed it. This would also be a good place to include screenshots of your project in action.
+
