@@ -1,9 +1,19 @@
 Todo-app has a very intuitive UI with basic functionality.
 
-The interface:
+It has the following features:
+* 	Adding todo
+* 	Editing todo
+* 	Deleting todo
+* 	Filtering todo (All/Active/Completed)
+* 	Marking single todo as completed
+* 	Toggle all – mark all todos completed
+* 	Clear completed todos
+
+
+### The interface:
 
 ![](https://i.imgur.com/CXCMGeb.png?1)
 
-Additional functionality:
+Additional functionality (not visible on the image):
 * deleting a single todo - _x_ icon appearing when hovering on a todo
 * editing a todo - with double click
