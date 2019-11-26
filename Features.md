@@ -14,6 +14,7 @@ It has the following features:
 
 ![](https://i.imgur.com/CXCMGeb.png?1)
 
-Additional functionality (not visible on the image):
+Additional functionality:
 * deleting a single todo - _x_ icon appearing when hovering on a todo
+![](https://i.imgur.com/MilQgpn.png)
 * editing a todo - with double click
