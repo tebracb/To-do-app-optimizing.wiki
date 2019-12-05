@@ -20,6 +20,6 @@ The generated documentation can be found [here](https://tebracb.github.io/To-do-
 
 Download the file and open it in your preferred text editor. Run the following command in the terminal to download the dependencies:
 
-`npm install`
+`$ npm install`
 
 
